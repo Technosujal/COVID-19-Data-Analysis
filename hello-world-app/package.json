@@ -1,0 +1,17 @@
+{
+  "name": "hello-world-app",
+  "version": "1.0.0",
+  "description": "A simple web application that displays 'Hello World'.",
+  "main": "src/scripts/script.js",
+  "scripts": {
+    "start": "live-server src"
+  },
+  "keywords": [
+    "hello",
+    "world",
+    "web",
+    "application"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
